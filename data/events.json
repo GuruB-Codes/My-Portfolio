@@ -34,6 +34,17 @@
   },
   {
     "id": "event-4",
+    "title": "PROJEXA 2026 – The Project Expo",
+    "category": "Hackathon",
+    "badge": "First Prize",
+    "date": "2026",
+    "location": "Presidency University, Bengaluru",
+    "role": "Women's Safety Domain | First Prize Winner • Certificate of Achievement",
+    "description": "Secured First Prize at PROJEXA 2026 – The Project Expo, organized by Presidency School of Computer Science and Engineering, Presidency University, Bengaluru, for developing a Geo-Fenced Emergency Alert and Safety Assistance System for Women. Recognized for outstanding innovation, technical excellence, and impactful implementation.",
+    "snap": "assets/Snaps/Projexa.jpeg"
+  },
+  {
+    "id": "event-5",
     "title": "SheLeads 2.0 – National Level Hackathon",
     "category": "Hackathon",
     "badge": "Participant",
@@ -44,7 +55,7 @@
     "snap": "assets/Snaps/Sheleads.jpeg"
   },
   {
-    "id": "event-5",
+    "id": "event-6",
     "title": "Bengaluru Tech Summit 2024",
     "category": "Conference",
     "badge": "Conference",
