@@ -50,7 +50,7 @@
         <a href="projects.html" class="nav-link">Projects</a>
         <a href="achievements.html" class="nav-link">Experience</a>
         <a href="resume.html" class="nav-link">Certifications</a>
-        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="events.html" class="nav-link">Events</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
@@ -367,54 +367,68 @@
   </section>
 
 
-  <!-- Blog Section -->
-  <section id="blog" class="section">
+  <!-- Events Section -->
+  <section id="events" class="section">
     <div class="container">
       <div class="section-header reveal">
-        <h2 class="section-title">Latest from the <span style="color: #00d26a;">Blog</span></h2>
-        <p class="section-subtitle">Sharing insights and perspectives on modern software engineering</p>
+        <h2 class="section-title">Events &amp; <span style="color: #00d26a;">Hackathons</span></h2>
+        <p class="section-subtitle">National hackathons, developer summits, and technical workshops attended</p>
       </div>
 
-      <div class="blog-grid">
+      <div class="events-grid">
         
-        <!-- Card 1 -->
-        <div class="glass-card reveal-left" style="display: flex; flex-direction: column; overflow: hidden; padding: 0;">
-          <div style="height: 180px; background: linear-gradient(45deg, #1a1a2e, #16213e); position: relative; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid rgba(255,255,255,0.05);">
-            <span style="position: absolute; top: 15px; left: 15px; background: rgba(0, 0, 0, 0.6); padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; border: 1px solid rgba(255,255,255,0.1); color: #fff;">Blog Post</span>
-            <div style="font-size: 3rem; opacity: 0.3;">🔐</div>
+        <!-- Event Card 1 -->
+        <div class="glass-card event-card reveal-left">
+          <div class="event-card-header">
+            <span class="event-date">APR 2026 • BENGALURU</span>
+            <span class="event-tag-badge">🏆 Winner</span>
           </div>
-          <div style="padding: 25px;">
-            <div style="font-size: 0.85rem; color: var(--text-dim); margin-bottom: 10px; display: flex; align-items: center; gap: 5px;">
-              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-              Mar 23, 2026
-            </div>
-            <h3 style="margin: 0 0 10px 0; font-size: 1.25rem;">How I Built Threat Rakshaka: An APK Security Analyzer</h3>
-            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; line-height: 1.5;">From APK permissions to risk scoring and deep analysis with MobSF.</p>
-            <a href="blog.html" style="color: #00d26a; font-weight: 600; font-size: 0.9rem; text-decoration: none; display: flex; align-items: center; gap: 5px;">Read Article <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-          </div>
+          <h3 class="event-title">PROTONEX 2026 National Hackathon</h3>
+          <div class="event-role">Role: Hardware Lead • 1st Place</div>
+          <p class="event-desc">
+            Secured 1st Place out of 50+ teams engineering Jagruthi Women Safety IoT LoRa Mesh Network.
+          </p>
+          <button onclick="openModal('assets/Snaps/Protonex.jpeg')" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.45rem 0.9rem; margin-top: auto; align-self: flex-start; cursor: pointer;">
+            View Snap ↗
+          </button>
         </div>
 
-        <!-- Card 2 -->
-        <div class="glass-card reveal-right" style="display: flex; flex-direction: column; overflow: hidden; padding: 0;">
-          <div style="height: 180px; background: linear-gradient(45deg, #0f2027, #203a43); position: relative; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid rgba(255,255,255,0.05);">
-            <span style="position: absolute; top: 15px; left: 15px; background: rgba(0, 0, 0, 0.6); padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; border: 1px solid rgba(255,255,255,0.1); color: #fff;">Blog Post</span>
-            <div style="font-size: 3rem; opacity: 0.3;">🌐</div>
+        <!-- Event Card 2 -->
+        <div class="glass-card event-card reveal-right">
+          <div class="event-card-header">
+            <span class="event-date">APR 2026 • BENGALURU</span>
+            <span class="event-tag-badge">🛡️ Best Safety</span>
           </div>
-          <div style="padding: 25px;">
-            <div style="font-size: 0.85rem; color: var(--text-dim); margin-bottom: 10px; display: flex; align-items: center; gap: 5px;">
-              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-              Mar 18, 2026
-            </div>
-            <h3 style="margin: 0 0 10px 0; font-size: 1.25rem;">Building Jagruthi: An IoT-Based Women Safety System</h3>
-            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; line-height: 1.5;">How ESP32, GPS, GSM and LoRa can work together for emergency communication.</p>
-            <a href="blog.html" style="color: #00d26a; font-weight: 600; font-size: 0.9rem; text-decoration: none; display: flex; align-items: center; gap: 5px;">Read Article <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <h3 class="event-title">NammaSuraksha 2.0 Hackathon</h3>
+          <div class="event-role">Role: Android App Developer</div>
+          <p class="event-desc">
+            Awarded Best Public Safety Solution for APK Guard Android Malware Detection platform.
+          </p>
+          <button onclick="openModal('assets/Snaps/Namma_Suraksha.jpeg')" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.45rem 0.9rem; margin-top: auto; align-self: flex-start; cursor: pointer;">
+            View Snap ↗
+          </button>
+        </div>
+
+        <!-- Event Card 3 -->
+        <div class="glass-card event-card reveal">
+          <div class="event-card-header">
+            <span class="event-date">NOV 2024 • BENGALURU</span>
+            <span class="event-tag-badge">🎤 Conference</span>
           </div>
+          <h3 class="event-title">Bengaluru Tech Summit 2024</h3>
+          <div class="event-role">Technology Conference &amp; Innovation Expo &bull; Theme: UNBOUND &ndash; Breaking Boundaries</div>
+          <p class="event-desc">
+            Attended Bengaluru Tech Summit 2024, exploring emerging technologies, AI innovations, IoT solutions, startup ecosystems, and industry advancements. Gained valuable insights into the latest technology trends and innovation opportunities.
+          </p>
+          <button onclick="openModal('assets/Snaps/BLR_tech_summit_2024.jpeg')" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.45rem 0.9rem; margin-top: auto; align-self: flex-start; cursor: pointer;">
+            View Snap ↗
+          </button>
         </div>
 
       </div>
 
       <div style="text-align: center;" class="reveal-zoom">
-        <a href="blog.html" class="btn btn-secondary" style="background: var(--bg-card); color: var(--text-primary); border: 1px solid rgba(255, 255, 255, 0.1);">View All Posts &rarr;</a>
+        <a href="events.html" class="btn btn-secondary" style="background: var(--bg-card); color: var(--text-primary); border: 1px solid rgba(255, 255, 255, 0.1);">View All Events &rarr;</a>
       </div>
     </div>
   </section>
@@ -462,6 +476,7 @@
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="events.html">Events</a></li>
           </ul>
         </div>
 

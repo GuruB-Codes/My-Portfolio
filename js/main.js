@@ -157,6 +157,7 @@ async function fetchJSONData(filePath) {
 
 // Certificate Modal Lightbox Functions
 function openModal(imgSrc) {
+  if (!imgSrc || imgSrc === '#' || imgSrc.trim() === '') return;
   const modal = document.getElementById('certModal');
   const modalImg = document.getElementById('modalImg');
   if(modal && modalImg) {

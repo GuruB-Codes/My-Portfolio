@@ -1,0 +1,57 @@
+[
+  {
+    "id": "event-1",
+    "title": "PROTONEX 2026 National Hackathon",
+    "category": "Hackathon",
+    "badge": "Winner • 1st Place",
+    "date": "April 2026",
+    "location": "Bengaluru, India",
+    "role": "Hardware Lead",
+    "description": "Secured 1st Place out of 50+ competing teams for engineering Jagruthi, an off-grid IoT LoRa mesh network device for women's emergency safety and instant SOS alerting.",
+    "snap": "assets/Snaps/Protonex.jpeg"
+  },
+  {
+    "id": "event-2",
+    "title": "NammaSuraksha 2.0 Hackathon",
+    "category": "Hackathon",
+    "badge": "Best Public Safety",
+    "date": "April 2026",
+    "location": "Bengaluru, India",
+    "role": "Android App Developer",
+    "description": "Awarded Best Public Safety Solution for architecting APK Guard, an automated Android application malware detection and static security risk analysis platform.",
+    "snap": "assets/Snaps/Namma_Suraksha.jpeg"
+  },
+  {
+    "id": "event-3",
+    "title": "CIDECODE Hackathon (PES University)",
+    "category": "Hackathon",
+    "badge": "Consolation Prize",
+    "date": "July 2026",
+    "location": "PES University, Bengaluru",
+    "role": "Frontend Developer",
+    "description": "Built an interactive APK Threat Analysis Platform with Command & Control (C2) server detection, analyzing network signatures and unauthorized permission abuses.",
+    "snap": "assets/Snaps/PES_Hackthon.jpeg"
+  },
+  {
+    "id": "event-4",
+    "title": "SheLeads 2.0 – National Level Hackathon",
+    "category": "Hackathon",
+    "badge": "Participant",
+    "date": "5–6 March 2026",
+    "location": "Presidency University, Bengaluru",
+    "role": "Agriculture Domain | Participant • Certificate of Participation",
+    "description": "Participated in a national-level hackathon, developing an innovative agriculture-focused solution and gaining experience in teamwork, problem-solving, and innovation.",
+    "snap": "assets/Snaps/Sheleads.jpeg"
+  },
+  {
+    "id": "event-5",
+    "title": "Bengaluru Tech Summit 2024",
+    "category": "Conference",
+    "badge": "Conference",
+    "date": "November 2024",
+    "location": "Bengaluru, Karnataka",
+    "role": "Technology Conference & Innovation Expo • Theme: UNBOUND – Breaking Boundaries",
+    "description": "Attended Bengaluru Tech Summit 2024, exploring emerging technologies, AI innovations, IoT solutions, startup ecosystems, and industry advancements. Gained valuable insights into the latest technology trends and innovation opportunities.",
+    "snap": "assets/Snaps/BLR_tech_summit_2024.jpeg"
+  }
+]

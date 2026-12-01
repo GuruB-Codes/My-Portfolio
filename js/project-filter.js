@@ -4,7 +4,7 @@
 
 function runProjectFilterInit() {
   const filterButtons = document.querySelectorAll(".filter-btn");
-  const projectCards = document.querySelectorAll(".project-card");
+  const projectCards = document.querySelectorAll(".project-card, .event-card");
 
   filterButtons.forEach(button => {
     button.addEventListener("click", () => {
