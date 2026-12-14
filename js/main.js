@@ -161,8 +161,9 @@ function openModal(imgSrc) {
   const modal = document.getElementById('certModal');
   const modalImg = document.getElementById('modalImg');
   if(modal && modalImg) {
-    modal.style.display = 'block';
+    modal.style.display = 'flex';
     modalImg.src = imgSrc;
+    document.body.style.overflow = 'hidden';
   }
 }
 
@@ -170,13 +171,20 @@ function closeModal() {
   const modal = document.getElementById('certModal');
   if(modal) {
     modal.style.display = 'none';
+    document.body.style.overflow = '';
   }
 }
 
-// Close modal when clicking outside the image
+// Close modal when clicking outside the image or pressing Escape
 document.addEventListener('click', function(event) {
   const modal = document.getElementById('certModal');
   if (event.target == modal) {
+    closeModal();
+  }
+});
+
+document.addEventListener('keydown', function(event) {
+  if (event.key === 'Escape') {
     closeModal();
   }
 });
